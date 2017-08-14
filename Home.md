@@ -1,6 +1,6 @@
 ## Parte 1
 
-1)Which website hosts the Ruby gem for Ruby on Rails? Hint: When in doubt, Google it. `#: e *`
+1)Which website hosts the Ruby gem for Ruby on Rails? Hint: When in doubt, Google it. <br />
   https://rubygems.org/ 
 2)What is the current version number of Rails? 
   5.1.3 
