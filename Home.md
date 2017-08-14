@@ -1,12 +1,12 @@
 ## Parte 1
 
 1)Which website hosts the Ruby gem for Ruby on Rails? Hint: When in doubt, Google it. <br />
-  https://rubygems.org/ <br />
-2)What is the current version number of Rails? 
-  5.1.3 
-3)As of this moment, how many total times has Ruby on Rails been downloaded? 
-  15,418,854,656
-
+  https://rubygems.org/ <br/>
+2)What is the current version number of Rails? <br/>
+  5.1.3 <br/>
+3)As of this moment, how many total times has Ruby on Rails been downloaded? <br/>
+  15,418,854,656<br/>
+<br/>
 ## Parte 2
 
 1)According to the default Rails page, what is the version of Ruby on your system? Confirm by running ruby -v at the command line. 
